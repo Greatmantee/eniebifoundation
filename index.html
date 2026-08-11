@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eniebi Foundation — award-recognized nonprofit empowering lives through education, mentorship, STEM and community support across Nigeria. Recipient of the NACCS Distinguished Sponsorship Award 2026.">
+  <meta name="theme-color" content="#0E2A52">
+  <title>Eniebi Foundation — Empowering Lives, Transforming Futures | Award-Recognized Nonprofit</title>
+
+  <link rel="icon" type="image/png" href="assets/logo-nav.png">
+  <link rel="preload" as="image" href="assets/community.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,420;0,9..144,560;0,9..144,640;1,9..144,420;1,9..144,560&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Scroll progress: the four figures of the crest, as a ribbon -->
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Eniebi Foundation — home">
+        <img src="assets/logo-nav.png" alt="" width="44" height="41">
+        <span class="nav__name">Eniebi<em>Foundation</em></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#mission">Mission</a>
+        <a href="#programs">Programs</a>
+        <a href="skills-program.html">Skills Program</a>
+        <a href="recognition.html">Recognition</a>
+        <a href="#stories">Stories</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+
+      <a href="#support" class="btn btn--solid nav__cta">Get involved</a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__media" aria-hidden="true">
+      <img src="assets/community.jpg" alt="" fetchpriority="high">
+      <div class="hero__scrim"></div>
+    </div>
+
+    <!-- Signature: the orbit from the crest, drawn on load -->
+    <svg class="hero__orbit" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path id="orbitPath" d="M-80 620 C 320 360, 900 300, 1520 470" stroke="url(#orbitGrad)" stroke-width="1.5" stroke-linecap="round"/>
+      <circle id="orbitDot" r="7" fill="#E4A72E"/>
+      <defs>
+        <linearGradient id="orbitGrad" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#F5901F"/><stop offset=".34" stop-color="#2D7DD2"/>
+          <stop offset=".67" stop-color="#D6336C"/><stop offset="1" stop-color="#63B944"/>
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <div class="hero__glow hero__glow--a" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--b" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" id="heroTitle">
+        Empowering <em>lives</em>,<br>transforming <em>futures</em>.
+      </h1>
+      <p class="hero__lede" data-reveal>
+        Eniebi Foundation opens doors that circumstance closed — free exam forms,
+        mentorship, skills and STEM programs for young Nigerians who only needed a chance.
+      </p>
+      <div class="hero__actions" data-reveal>
+        <a class="btn btn--gold" href="#join">Support a student</a>
+        <a class="btn btn--ghost" href="#programs">Explore our work</a>
+      </div>
+    </div>
+
+    <!-- Floating recognition badge -->
+    <a class="award-badge" href="recognition.html" data-reveal>
+      <span class="award-badge__trophy" aria-hidden="true">🏆</span>
+      <span class="award-badge__text">
+        <strong>Distinguished Sponsorship Award</strong>
+        <span>NACCS · Southern Delta University</span>
+        <em>2026</em>
+      </span>
+    </a>
+  </section>
+
+  <!-- ============ SKILLS PROGRAM PROMO ============ -->
+  <section class="promo section" aria-labelledby="promoTitle">
+    <div class="wrap">
+      <a class="promo__card" href="skills-program.html">
+        <div class="promo__glow" aria-hidden="true"></div>
+        <div class="promo__copy">
+          <p class="promo__flag"><span class="promo__pulse"></span> Now enrolling &middot; 3-month programme</p>
+          <h2 class="promo__title" id="promoTitle">Free Baking &amp; Makeup <em>Skills Acquisition</em></h2>
+          <p class="promo__lede">Acquire a skill. Create opportunities. Secure your future. 100% free hands-on training with certification, mentorship and business coaching — open to young people, women and aspiring entrepreneurs.</p>
+          <span class="btn btn--gold promo__btn">Learn more &amp; register →</span>
+        </div>
+        <figure class="promo__media">
+          <img src="assets/skills-flyer.jpg" alt="Eniebi Foundation 3-Month Free Baking & Makeup Skills Acquisition Program flyer" loading="lazy" width="1206" height="904">
+        </figure>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ RECOGNITION & ACHIEVEMENTS ============ -->
+  <section class="recognition section section--tint" id="recognition" aria-labelledby="recogTitle">
+    <div class="wrap">
+      <p class="eyebrow">Recognition &amp; achievements</p>
+      <h2 class="h2" id="recogTitle">Recognized for <em>making a difference</em></h2>
+      <p class="section__lede">Our commitment to empowering lives and transforming futures continues to earn recognition from respected institutions and partners.</p>
+
+      <div class="award-card" data-reveal>
+        <figure class="award-card__media">
+          <img src="assets/award-presentation.jpg" alt="An official presents the Distinguished Sponsorship Award plaque to an Eniebi Foundation representative at SDU Cybersecurity Day 2026" loading="lazy" width="1080" height="852">
+          <figcaption class="award-card__chip">🏆 Awarded 3 June 2026</figcaption>
+        </figure>
+        <div class="award-card__body">
+          <span class="ribbon" aria-hidden="true"></span>
+          <h3>Distinguished Sponsorship Award</h3>
+          <p class="award-card__by">
+            Presented by the <strong>National Association of Cybersecurity Students (NACCS)</strong><br>
+            Southern Delta University Chapter
+          </p>
+          <p class="award-card__desc">
+            Presented in recognition of Eniebi Foundation's generous support and contribution to
+            the success of SDU Cybersecurity Day 2026 — empowering innovation, awareness and
+            cyber resilience.
+          </p>
+          <a class="btn btn--solid" href="recognition.html">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LATEST NEWS & IMPACT STORIES ============ -->
+  <section class="news section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <p class="eyebrow">Updates</p>
+      <h2 class="h2" id="newsTitle">Latest news &amp; impact stories</h2>
+      <p class="section__lede">Follow our journey as we continue creating opportunities, empowering young people and transforming communities.</p>
+
+      <div class="news__grid">
+        <article class="ncard" data-stagger>
+          <a class="ncard__link" href="#" aria-label="Read more: Eniebi Foundation sponsors 50 JAMB forms for Alabini students">
+            <figure class="ncard__media">
+              <img src="assets/gallery-1.jpg" alt="Students holding the 50 Free JAMB Forms campaign banner" loading="lazy" width="620" height="820">
+              <span class="ncard__badge" style="--accent:#2D7DD2">Education</span>
+            </figure>
+            <div class="ncard__body">
+              <time datetime="2026-05">May 2026</time>
+              <h3>Eniebi Foundation sponsors 50 JAMB forms for Alabini students</h3>
+              <p>Fifty deserving students received sponsored JAMB registration as part of the foundation's commitment to expanding access to higher education.</p>
+              <span class="ncard__more">Read more →</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="ncard" data-stagger>
+          <a class="ncard__link" href="recognition.html" aria-label="Read more: Foundation receives Distinguished Sponsorship Award">
+            <figure class="ncard__media">
+              <img src="assets/award-presentation.jpg" alt="The Distinguished Sponsorship Award being presented to Eniebi Foundation" loading="lazy" width="1080" height="852">
+              <span class="ncard__badge" style="--accent:#E4A72E">Awards</span>
+            </figure>
+            <div class="ncard__body">
+              <time datetime="2026-06">June 2026</time>
+              <h3>Foundation receives Distinguished Sponsorship Award</h3>
+              <p>The foundation was honoured by NACCS Southern Delta University in recognition of its outstanding contribution to educational development.</p>
+              <span class="ncard__more">Read more →</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="ncard" data-stagger>
+          <a class="ncard__link" href="#" aria-label="Read more: Community outreach reaches hundreds of young people">
+            <figure class="ncard__media">
+              <img src="assets/community.jpg" alt="Young people and volunteers gathered at an Eniebi Foundation outreach" loading="lazy" width="1280" height="848">
+              <span class="ncard__badge" style="--accent:#63B944">Community</span>
+            </figure>
+            <div class="ncard__body">
+              <time datetime="2026">2026</time>
+              <h3>Community outreach reaches hundreds of young people</h3>
+              <p>Our outreach programs continue to equip young people with mentorship, educational support and digital skills.</p>
+              <span class="ncard__more">Read more →</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMPACT STATS ============ -->
+  <section class="impact" id="impact" aria-labelledby="impactTitle">
+    <div class="wrap">
+      <h2 class="visually-hidden" id="impactTitle">Our impact</h2>
+      <dl class="impact__grid">
+        <div class="impact__cell">
+          <dt>Free JAMB forms funded</dt>
+          <dd><span class="count" data-count="50">0</span></dd>
+        </div>
+        <div class="impact__cell">
+          <dt>Young people reached</dt>
+          <dd><span class="count" data-count="200" data-suffix="+">0</span></dd>
+        </div>
+        <div class="impact__cell">
+          <dt>Core programs</dt>
+          <dd><span class="count" data-count="7">0</span></dd>
+        </div>
+        <div class="impact__cell">
+          <dt>Shared future</dt>
+          <dd><span class="count" data-count="1">0</span></dd>
+        </div>
+      </dl>
+
+      <div class="achievements">
+        <p class="achievements__label">Milestones so far</p>
+        <ul class="achievements__grid">
+          <li class="ach" data-stagger>Sponsored educational initiatives across Delta State communities</li>
+          <li class="ach" data-stagger>Empowered students through scholarship opportunities</li>
+          <li class="ach" data-stagger>Supported cybersecurity awareness at SDU Cybersecurity Day 2026</li>
+          <li class="ach ach--gold" data-stagger>Recipient of the Distinguished Sponsorship Award (2026)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MISSION ============ -->
+  <section class="mission section" id="mission" aria-labelledby="missionTitle">
+    <div class="wrap mission__grid">
+      <div class="mission__copy">
+        <p class="eyebrow">Why we exist</p>
+        <h2 class="h2" id="missionTitle">Talent is everywhere. <em>Opportunity is not.</em></h2>
+        <p>
+          Our mission is to empower lives through quality education, skill development,
+          innovation, mentorship and community support — initiatives that inspire real
+          transformation and create lasting positive impact.
+        </p>
+        <p>
+          Our vision is a world where individuals and communities are empowered through
+          education, innovation and sustainable opportunities to reach their full potential.
+        </p>
+        <blockquote class="mission__motto">
+          <span class="ribbon" aria-hidden="true"></span>
+          “Together, we can build a better world. One life. One community. One future.”
+        </blockquote>
+      </div>
+      <figure class="mission__media" data-parallax>
+        <img src="assets/gallery-1.jpg" alt="Students and volunteers of the Eniebi Foundation gathered in Jeddo, Warri" loading="lazy" width="620" height="820">
+        <figcaption>Alabini students at the 50 Free JAMB Forms outreach, Jeddo — February 2026</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ TRUST ============ -->
+  <section class="trust section section--tint" aria-labelledby="trustTitle">
+    <div class="wrap trust__grid">
+      <figure class="trust__media" data-reveal>
+        <img src="assets/award-handshake.jpg" alt="A university official shakes hands with the Eniebi Foundation representative while presenting the award plaque" loading="lazy" width="1080" height="797">
+      </figure>
+      <div class="trust__copy">
+        <p class="eyebrow">Credibility</p>
+        <h2 class="h2" id="trustTitle">Why organisations <em>trust us</em></h2>
+        <ul class="trust__list">
+          <li data-stagger><strong>Recognised</strong> by respected educational institutions.</li>
+          <li data-stagger><strong>Committed</strong> to transparency and measurable impact.</li>
+          <li data-stagger><strong>Dedicated</strong> to youth development and innovation.</li>
+          <li data-stagger><strong>Trusted</strong> partner in community transformation.</li>
+        </ul>
+        <a class="btn btn--solid" href="recognition.html">See our recognition →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMS ============ -->
+  <section class="programs section" id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 class="h2" id="programsTitle">Empowerment pillars</h2>
+      <p class="section__lede">Our core programs are designed to tackle systemic challenges — direct educational support, economic lifelines and digital literacy.</p>
+
+      <div class="programs__grid">
+
+        <article class="pcard" style="--accent:#2D7DD2" data-stagger>
+          <header class="pcard__head">
+            <div class="pcard__icon" aria-hidden="true">📚</div>
+            <span class="pcard__num" aria-hidden="true">01</span>
+          </header>
+          <h3>Education excellence</h3>
+          <p class="pcard__lede">Creating pathways for academic success through sponsorships, learning materials and specialized exam coaching.</p>
+          <ul class="pcard__list">
+            <li>50 Free JAMB Forms scholarship campaign for Alabini students</li>
+            <li>Textbooks, desks and learning materials for underserved rural schools</li>
+            <li>After-school tutoring, remedial prep and secondary school support circles</li>
+            <li>Academic scholarships toward university tuition and boarding</li>
+          </ul>
+        </article>
+
+        <article class="pcard" style="--accent:#F5901F" data-stagger>
+          <header class="pcard__head">
+            <div class="pcard__icon" aria-hidden="true">🌱</div>
+            <span class="pcard__num" aria-hidden="true">02</span>
+          </header>
+          <h3>Youth &amp; women empowerment</h3>
+          <p class="pcard__lede">Equipping next-generation minds and female leaders with vocational skills, business mentorship and startup support.</p>
+          <ul class="pcard__list">
+            <li>Practical skills bootcamps: tailored fashion design, catering and agri-business</li>
+            <li>Entrepreneurship classes, financial literacy and digital banking training</li>
+            <li>Business launch packs and startup support for female artisans</li>
+            <li>Post-training mentorship network linking learners with seasoned experts</li>
+          </ul>
+        </article>
+
+        <article class="pcard" style="--accent:#D6336C" data-stagger>
+          <header class="pcard__head">
+            <div class="pcard__icon" aria-hidden="true">🔬</div>
+            <span class="pcard__num" aria-hidden="true">03</span>
+          </header>
+          <h3>STEM &amp; innovation</h3>
+          <p class="pcard__lede">Fostering digital equity through computers, coding camps, robotics workshops and creative problem-solving forums.</p>
+          <ul class="pcard__list">
+            <li>Introductory to advanced computer literacy and visual coding courses</li>
+            <li>Robotics and smart-system prototype workshops in underserved communities</li>
+            <li>Working toward tech labs with off-grid solar electricity</li>
+            <li>Annual STEM hackathon promoting tech solutions for community challenges</li>
+          </ul>
+        </article>
+
+        <article class="pcard" style="--accent:#63B944" data-stagger>
+          <header class="pcard__head">
+            <div class="pcard__icon" aria-hidden="true">🏘️</div>
+            <span class="pcard__num" aria-hidden="true">04</span>
+          </header>
+          <h3>Community transformation</h3>
+          <p class="pcard__lede">Revitalizing local infrastructure, improving sanitation and building supportive spaces for community progress.</p>
+          <ul class="pcard__list">
+            <li>Clean water and solar-borehole advocacy in water-stressed areas</li>
+            <li>Renovating run-down classrooms into warm, clean learning spaces</li>
+            <li>Establishing community library and digital resource hubs</li>
+            <li>Advocacy campaigns on health, hygiene and environmental stewardship</li>
+          </ul>
+        </article>
+
+        <article class="pcard" style="--accent:#E4A72E" data-stagger>
+          <header class="pcard__head">
+            <div class="pcard__icon" aria-hidden="true">🧭</div>
+            <span class="pcard__num" aria-hidden="true">05</span>
+          </header>
+          <h3>Leadership development</h3>
+          <p class="pcard__lede">Nurturing civic-minded, responsible change-makers who drive progress from within their own communities.</p>
+          <ul class="pcard__list">
+            <li>Annual youth governance and leadership intensive retreats</li>
+            <li>Peer mentorship programs in local high schools and colleges</li>
+            <li>Civic awareness workshops and community volunteerism projects</li>
+            <li>Public speaking, negotiation and strategy masterclasses</li>
+          </ul>
+        </article>
+
+        <article class="pcard" style="--accent:#7048B6" data-stagger>
+          <header class="pcard__head">
+            <div class="pcard__icon" aria-hidden="true">💜</div>
+            <span class="pcard__num" aria-hidden="true">06</span>
+          </header>
+          <h3>Humanitarian support</h3>
+          <p class="pcard__lede">Providing immediate, compassionate care, food supplies and health outreaches to vulnerable families.</p>
+          <ul class="pcard__list">
+            <li>Medical outreach clinics providing free testing and medication</li>
+            <li>Nutritional support drives and food baskets for the elderly and widows</li>
+            <li>Disaster relief and emergency response packages for families in need</li>
+            <li>Sanitation kit distribution and maternal health support programs</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section class="journey section section--tint" id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <p class="eyebrow">The journey</p>
+      <h2 class="h2" id="journeyTitle">From an idea to a movement</h2>
+
+      <ol class="timeline">
+        <li class="tl" data-stagger>
+          <div class="tl__marker" style="--accent:#2D7DD2"></div>
+          <div class="tl__card">
+            <span class="tl__date">The beginning</span>
+            <h3>A promise to our community</h3>
+            <p>Eniebi Foundation is born from a simple conviction: no bright student in Delta State should lose their future to the cost of a form.</p>
+          </div>
+        </li>
+        <li class="tl" data-stagger>
+          <div class="tl__marker" style="--accent:#F5901F"></div>
+          <div class="tl__card">
+            <span class="tl__date">Building the base</span>
+            <h3>Mentorship circles &amp; outreach</h3>
+            <p>Volunteers begin visiting schools and communities around Warri — listening first, then designing programs around real needs.</p>
+          </div>
+        </li>
+        <li class="tl" data-stagger>
+          <div class="tl__marker" style="--accent:#E4A72E"></div>
+          <div class="tl__card tl__card--highlight">
+            <span class="tl__date">13 February 2026 · Jeddo, Warri</span>
+            <h3>50 Free JAMB Forms for Alabini students</h3>
+            <p>Under the theme <em>“Education for All, Opportunities for Life,”</em> fifty students received fully funded JAMB registration at Harvard International School, Jeddo — fifty university dreams kept alive.</p>
+          </div>
+        </li>
+        <li class="tl" data-stagger>
+          <div class="tl__marker" style="--accent:#63B944"></div>
+          <div class="tl__card">
+            <span class="tl__date">What's next</span>
+            <h3>STEM labs &amp; skills bootcamps</h3>
+            <p>We're working toward hands-on technology labs and vocational bootcamps — join us and help build them.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ STORIES ============ -->
+  <section class="stories section section--navy" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--light">Voices</p>
+      <h2 class="h2" id="storiesTitle">What a single form can change</h2>
+
+      <div class="stories__grid">
+        <figure class="story" data-stagger>
+          <blockquote>“I had given up on writing JAMB this year. When my name was called at Jeddo, I couldn't believe it. Now I'm preparing for university.”</blockquote>
+          <figcaption><strong>Beneficiary student</strong><span>Alabini community, 2026 cohort</span></figcaption>
+        </figure>
+        <figure class="story" data-stagger>
+          <blockquote>“What moved me was how organized it was — not just handing out forms, but sitting with each student to talk about their course choices.”</blockquote>
+          <figcaption><strong>Community volunteer</strong><span>Jeddo outreach team</span></figcaption>
+        </figure>
+        <figure class="story" data-stagger>
+          <blockquote>“Education for all, opportunities for life is not a slogan here. You can see it in how they follow up with every single student afterwards.”</blockquote>
+          <figcaption><strong>Teacher</strong><span>Harvard International School, Jeddo</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery section section--tint" id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <p class="eyebrow">Visual archive</p>
+      <h2 class="h2" id="galleryTitle">Moments of hope</h2>
+      <p class="section__lede">Real photographs from our initiatives, volunteer actions and outreach events. Filter by program area.</p>
+
+      <div class="gallery__filters" id="galleryFilters" role="group" aria-label="Filter gallery by category"></div>
+
+      <div class="masonry" id="masonry">
+        <figure class="gitem" data-category="Awards" data-stagger>
+          <img src="assets/award-presentation.jpg" alt="Presentation of the Distinguished Sponsorship Award plaque to Eniebi Foundation" loading="lazy" width="1080" height="852">
+          <figcaption><span class="gitem__cat">Awards</span><strong>Distinguished Sponsorship Award</strong><time datetime="2026-06-03">Jun 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Education" data-stagger>
+          <img src="assets/gallery-1.jpg" alt="Volunteers and students holding the Eniebi Foundation banner" loading="lazy" width="620" height="820">
+          <figcaption><span class="gitem__cat">Education</span><strong>Alabini JAMB candidates</strong><time datetime="2026-02">Feb 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Events" data-stagger>
+          <img src="assets/award-sponsors.jpg" alt="Eniebi Foundation team seated at the sponsors and partners table at SDU Cybersecurity Day 2026" loading="lazy" width="1080" height="686">
+          <figcaption><span class="gitem__cat">Events</span><strong>SDU Cybersecurity Day 2026</strong><time datetime="2026-06-03">Jun 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Community" data-stagger>
+          <img src="assets/gallery-4.jpg" alt="Students gathered outside Harvard International School, Jeddo" loading="lazy" width="1280" height="420">
+          <figcaption><span class="gitem__cat">Community</span><strong>Outreach day at Jeddo</strong><time datetime="2026-02">Feb 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Education" data-stagger>
+          <img src="assets/gallery-3.jpg" alt="Beneficiary students at the JAMB forms outreach" loading="lazy" width="520" height="780">
+          <figcaption><span class="gitem__cat">Education</span><strong>Beneficiary students</strong><time datetime="2026-02">Feb 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Awards" data-stagger>
+          <img src="assets/award-handshake.jpg" alt="Handshake during the award presentation at SDU Cybersecurity Day 2026" loading="lazy" width="1080" height="797">
+          <figcaption><span class="gitem__cat">Awards</span><strong>Honoured by NACCS, SDU chapter</strong><time datetime="2026-06-03">Jun 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Education" data-stagger>
+          <img src="assets/gallery-5.jpg" alt="Program poster: 50 Free JAMB Forms — Education for All, Opportunities for Life" loading="lazy" width="720" height="540">
+          <figcaption><span class="gitem__cat">Education</span><strong>Education for All campaign</strong><time datetime="2026-02">Feb 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Community" data-stagger>
+          <img src="assets/gallery-2.jpg" alt="The Eniebi Foundation outreach banner held by students" loading="lazy" width="760" height="500">
+          <figcaption><span class="gitem__cat">Community</span><strong>The team &amp; volunteers</strong><time datetime="2026-02">Feb 2026</time></figcaption>
+        </figure>
+        <figure class="gitem" data-category="Community" data-stagger>
+          <img src="assets/community.jpg" alt="The full outreach team and beneficiaries in Jeddo, Warri" loading="lazy" width="1280" height="848">
+          <figcaption><span class="gitem__cat">Community</span><strong>Full cohort, Jeddo outreach</strong><time datetime="2026-02">Feb 2026</time></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARTNERS & SUPPORTERS ============ -->
+  <section class="lpartners section" id="partners" aria-labelledby="lpartnersTitle">
+    <div class="wrap">
+      <p class="eyebrow">Side by side</p>
+      <h2 class="h2" id="lpartnersTitle">Our partners &amp; supporters</h2>
+      <p class="section__lede">Working together with organizations, educational institutions and community leaders to create lasting impact across Delta State and beyond.</p>
+
+      <ul class="lpartners__grid">
+        <li class="plogo" data-stagger>
+          <img src="assets/nacss-logo.png" alt="National Association of Cybersecurity Students (NACCS) logo" loading="lazy" width="400" height="400">
+          <span>NACCS · Southern Delta University</span>
+        </li>
+        <li class="plogo" data-stagger>
+          <img src="assets/sdu-logo.png" alt="Southern Delta University, Ozoro logo" loading="lazy" width="400" height="400">
+          <span>Southern Delta University</span>
+        </li>
+        <li class="plogo" data-stagger>
+          <div class="plogo__mono" style="--accent:#2D7DD2" aria-hidden="true">CS</div>
+          <span>Community Schools</span>
+        </li>
+        <li class="plogo" data-stagger>
+          <div class="plogo__mono" style="--accent:#E4A72E" aria-hidden="true">CO</div>
+          <span>Corporate Sponsors</span>
+        </li>
+        <li class="plogo" data-stagger>
+          <div class="plogo__mono" style="--accent:#63B944" aria-hidden="true">NG</div>
+          <span>NGO Partners</span>
+        </li>
+        <li class="plogo plogo--you" data-stagger>
+          <a href="#support">
+            <div class="plogo__mono" style="--accent:#D6336C" aria-hidden="true">+</div>
+            <span>Your organization — partner with us</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SUPPORT: DONATE + PARTNER ============ -->
+  <section class="support section section--tint" id="support" aria-labelledby="supportTitle">
+    <div class="wrap">
+      <h2 class="visually-hidden" id="supportTitle">Support the foundation</h2>
+      <div class="support__grid">
+
+        <!-- Donate card -->
+        <article class="scard scard--donate" data-stagger>
+          <p class="scard__badge scard__badge--green">♡ Support education &amp; innovation</p>
+          <h3 class="scard__title">Empower a life today</h3>
+          <p class="scard__lede">100% of your contribution directly funds learning sponsorships, exam entries, skills training and community programs.</p>
+
+          <div class="amounts" id="amounts" role="group" aria-label="Choose an amount">
+            <button type="button" class="amount" data-amount="5000">₦5,000</button>
+            <button type="button" class="amount is-active" data-amount="10000" aria-pressed="true">₦10,000</button>
+            <button type="button" class="amount" data-amount="25000">₦25,000</button>
+            <button type="button" class="amount" data-amount="50000">₦50,000</button>
+          </div>
+
+          <label class="field">
+            <span>Or enter a custom amount (₦)</span>
+            <input type="number" id="customAmount" min="500" step="500" inputmode="numeric" placeholder="Enter custom amount…">
+          </label>
+
+          <p class="impact-note" id="impactNote" aria-live="polite">
+            <strong>Your impact:</strong> <span id="impactText">Covers 1 free JAMB form + prep materials for an Alabini student</span>
+          </p>
+
+          <a class="btn btn--gold btn--block" id="donateBtn"
+             href="https://wa.me/2349053073320" target="_blank" rel="noopener">
+            Donate &amp; sponsor now ♡
+          </a>
+          <p class="scard__fine">Opens WhatsApp to our team — you'll receive account details and a confirmation of the student you sponsor.</p>
+        </article>
+
+        <!-- Partner card -->
+        <article class="scard scard--partner" data-stagger>
+          <p class="scard__badge scard__badge--navy">✦ Join the movement</p>
+          <h3 class="scard__title">Partner with us</h3>
+          <p class="scard__lede">We welcome volunteers, school mentors, civic groups and corporate partners looking to co-sponsor programs.</p>
+
+          <form id="partnerForm" novalidate>
+            <label class="field">
+              <span>Your name</span>
+              <input type="text" id="pName" name="name" placeholder="Enter your name…" required autocomplete="name">
+            </label>
+            <label class="field">
+              <span>Your email</span>
+              <input type="email" id="pEmail" name="email" placeholder="Enter your email address…" required autocomplete="email">
+            </label>
+            <label class="field">
+              <span>I want to join as…</span>
+              <select id="pRole" name="role">
+                <option>Individual volunteer / mentor</option>
+                <option>School or teacher partner</option>
+                <option>Civic or community group</option>
+                <option>Corporate sponsor</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Brief message</span>
+              <textarea id="pMsg" name="message" rows="4" placeholder="Tell us a bit about your ideas or interest…"></textarea>
+            </label>
+            <button type="submit" class="btn btn--solid btn--block">Submit application ↗</button>
+            <p class="scard__fine">Opens a pre-filled email to info@eniebifoundation.org — nothing is stored on this page.</p>
+          </form>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNER ============ -->
+  <section class="cta" id="join" aria-labelledby="ctaTitle">
+    <div class="cta__glow" aria-hidden="true"></div>
+    <div class="wrap cta__inner">
+      <img class="cta__crest" src="assets/logo-nav.png" alt="" width="88" height="82" loading="lazy">
+      <h2 class="cta__title" id="ctaTitle">One life. One community.<br><em>One future.</em></h2>
+      <p>₦7,700 sponsors one JAMB form — one student's shot at university. Your time, skills or partnership go just as far.</p>
+      <div class="cta__actions">
+        <a class="btn btn--gold" href="#support">Sponsor a form</a>
+        <a class="btn btn--ghost" href="#support">Volunteer with us</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo-nav.png" alt="Eniebi Foundation crest" width="56" height="52" loading="lazy">
+        <p class="footer__name">Eniebi Foundation</p>
+        <p class="footer__motto">Eniebi Foundation is a nonprofit organization. Together, we can build a better world: one life, one community, one future.</p>
+        <div class="footer__social">
+          <a href="https://facebook.com/eniebifoundation" aria-label="Facebook" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.2-1.5 1.5-1.5h1.4V4.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V11H7.7v3h2.5v7h3.3z"/></svg>
+          </a>
+          <a href="https://instagram.com/eniebifoundation" aria-label="Instagram" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://x.com/eniebifoundation" aria-label="X (Twitter)" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.2 3h3l-6.6 7.6L21.5 21h-6.1l-4.8-6.2L5.1 21h-3l7.1-8.1L2.6 3h6.2l4.3 5.7L17.2 3zm-1.1 16.2h1.7L7.7 4.7H5.9l10.2 14.5z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/eniebifoundation" aria-label="LinkedIn" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.9 8.9H3.6V20h3.3V8.9zM5.2 7.5a1.9 1.9 0 1 0 0-3.8 1.9 1.9 0 0 0 0 3.8zM20.4 20h-3.3v-5.6c0-1.5-.6-2.4-1.9-2.4-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H9.9V8.9h3.3v1.4c.4-.7 1.2-1.7 3-1.7 2.2 0 4.2 1.4 4.2 4.5V20z"/></svg>
+          </a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Site">
+        <h3>Quick navigation</h3>
+        <a href="#mission">Mission &amp; vision</a>
+        <a href="#programs">Core programs</a>
+        <a href="recognition.html">Recognition &amp; awards</a>
+        <a href="#stories">Success stories</a>
+        <a href="#gallery">Photo archive</a>
+        <a href="#support">Ways to support</a>
+      </nav>
+      <div class="footer__col">
+        <h3>Official contacts</h3>
+        <a href="tel:+2349031234567">+234 903 123 4567</a>
+        <a href="mailto:info@eniebifoundation.org">info@eniebifoundation.org</a>
+        <a href="https://www.eniebifoundation.org" rel="noopener">www.eniebifoundation.org</a>
+        <address>Plot 14, DDPA Jeddo, Along Jeddo Ughoton Road, Warri, Delta State, Nigeria.</address>
+      </div>
+      <div class="footer__col footer__col--news">
+        <h3>Stay updated</h3>
+        <p>Subscribe to our quarterly impact dispatch to read about campaigns and student scholarships.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <label class="visually-hidden" for="newsEmail">Email address</label>
+          <input type="email" id="newsEmail" placeholder="Your email address…" required autocomplete="email">
+          <button type="submit" class="btn btn--gold btn--block">Subscribe</button>
+          <p class="newsletter__note" id="newsNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <p><span>© 2026 Eniebi Foundation · Warri, Delta State, Nigeria</span><span class="footer__sep" aria-hidden="true"> · </span><em>One life. One community. One future.</em></p>
+    </div>
+  </footer>
+
+
+  <!-- Floating WhatsApp button -->
+  <a class="wa-fab" id="waFab"
+     href="https://wa.me/2349053073320?text=Hello%20Eniebi%20Foundation.%20I%20would%20like%20to%20know%20more%20about%20your%20programs%20and%20how%20I%20can%20support%20your%20mission."
+     target="_blank" rel="noopener"
+     aria-label="Chat with Eniebi Foundation on WhatsApp"
+     data-tooltip="Chat with Eniebi Foundation">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a9.9 9.9 0 0 0-8.6 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/>
+    </svg>
+  </a>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
